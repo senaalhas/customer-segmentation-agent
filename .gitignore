@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.png
+.tempmediaStorage/
+*labels_tmp.txt
+.streamlit/
